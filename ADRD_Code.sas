@@ -516,7 +516,7 @@ run;
 		quit;
 
 		data annual_crude_agegroup; set annual_crude_agegroup;
-			cruderate= (alzdem_death/personyears)*100000;
+			cruderate= (dem_death/personyears)*100000;
 		run;
 
 		proc sort data=annual_crude_agegroup;
